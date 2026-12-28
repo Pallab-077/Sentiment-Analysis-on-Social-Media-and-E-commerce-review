@@ -1,0 +1,7 @@
+streamlit
+pandas
+textblob
+keras
+tensorflow
+keras-applications
+openpyxl
